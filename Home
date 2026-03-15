@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haraa Reality Group</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #003366;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('realestate-banner.jpg') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .hero h1 {
+      font-size: 3em;
+    }
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+    .section h2 {
+      color: #004080;
+    }
+    .projects, .contact {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Haraa Reality Group</h1>
+  <p>Building Communities, Creating Value</p>
+</header>
+
+<nav>
+  <a href="#about">About Us</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h1>Welcome to Haraa Reality Group</h1>
+</div>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Established in 2026, Haraa Reality Group has successfully completed 25 projects and developed 100 acres of prime plot area in Guntur Lam, near the Inner Ring Road. We are committed to innovation, transparency, and timely delivery in every project we undertake.</p>
+</section>
+
+<section id="projects" class="section">
+  <h2>Our Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Residential Communities</h3>
+      <p>Modern living spaces designed for families, with easy access to city amenities.</p>
+    </div>
+    <div class="card">
+      <h3>Commercial Developments</h3>
+      <p>Strategic locations for businesses to thrive in Guntur and beyond.</p>
+    </div>
+    <div class="card">
+      <h3>Land Development</h3>
+      <p>100 acres of well-planned plots near Inner Ring Road, offering excellent investment opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <div class="card">
+      <h3>Get in Touch</h3>
+      <p>Email: info@haraarealitygroup.com</p>
+      <p>Phone: +91-XXXXXXXXXX</p>
+      <p>Location: Guntur Lam, Near Inner Ring Road</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Haraa Reality Group. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
